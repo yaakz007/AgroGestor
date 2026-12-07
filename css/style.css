@@ -1,0 +1,227 @@
+/* AgroGestor - estilos simples */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5ee;
+    color: #14241a;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Cabeçalho e menu */
+header {
+    background-color: #17382a;
+    padding: 15px 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #e3b53b;
+    margin: 0 0 10px 0;
+    font-size: 28px;
+}
+
+nav a {
+    display: inline-block;
+    color: #f2f5ee;
+    text-decoration: none;
+    padding: 8px 14px;
+    margin: 3px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #2f6b3f;
+}
+
+nav a.ativo {
+    background-color: #e3b53b;
+    color: #17382a;
+    font-weight: bold;
+}
+
+/* Conteúdo principal */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 2px solid #17382a;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #17382a;
+    margin-top: 0;
+}
+
+h3 {
+    color: #5b3f2b;
+}
+
+/* Botões de destaque */
+a.botao {
+    display: inline-block;
+    background-color: #e3b53b;
+    color: #17382a;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a.botao:hover {
+    background-color: #c99f2f;
+}
+
+/* Tabelas */
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #17382a;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #17382a;
+    color: #f2f5ee;
+}
+
+/* Vídeo */
+iframe {
+    max-width: 100%;
+    border: 2px solid #17382a;
+}
+
+/* Formulário */
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form select,
+form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 2px solid #5b3f2b;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+form label.aceite {
+    font-weight: normal;
+}
+
+form button {
+    margin-top: 20px;
+    background-color: #e3b53b;
+    color: #17382a;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Rodapé */
+footer {
+    background-color: #17382a;
+    color: #f2f5ee;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ---------- Usabilidade ---------- */
+
+/* Foco visível pra quem navega com o teclado */
+a:focus-visible,
+button:focus-visible,
+input:focus,
+textarea:focus,
+select:focus {
+    outline: 3px solid #e3b53b;
+    outline-offset: 2px;
+}
+
+/* Vídeo que se adapta à largura da tela */
+iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+}
+
+/* Mensagens de erro e sucesso dos formulários */
+.erro {
+    color: #b3261e;
+    font-weight: bold;
+    margin: 5px 0 0 0;
+    min-height: 1.2em;
+}
+
+form input.invalido,
+form textarea.invalido {
+    border-color: #b3261e;
+    background-color: #fdf0ef;
+}
+
+.contador {
+    text-align: right;
+    font-size: 14px;
+    color: #5b3f2b;
+    margin: 5px 0 0 0;
+}
+
+.contador.estourou {
+    color: #b3261e;
+    font-weight: bold;
+}
+
+.sucesso,
+.resultado {
+    font-weight: bold;
+    color: #17382a;
+    margin-top: 15px;
+}
+
+form input[type="text"][inputmode] {
+    width: 100%;
+}
+
+/* Telas pequenas (celular) */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        padding: 10px 12px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    form button {
+        width: 100%;
+    }
+}

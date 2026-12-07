@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O AgroGestor | AgroGestor</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/calculadora.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>AgroGestor</h1>
+        <nav>
+            <a href="./index.html">Início</a>
+            <a href="./problema.html">O problema</a>
+            <a href="./agrogestor.html" class="ativo">O AgroGestor</a>
+            <a href="./publico.html">Para quem é</a>
+            <a href="./contato.html">Fale Conosco</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>O AgroGestor</h2>
+            <p>Um sistema simples que segue o caminho que o produtor já faz de cabeça, só que registrado e com a conta feita.</p>
+        </section>
+
+        <section>
+            <h2>Como funciona</h2>
+            <ol>
+                <li><strong>Cadastra:</strong> a propriedade, as áreas de plantio e o que é cultivado ou criado em cada uma.</li>
+                <li><strong>Lança:</strong> os custos (insumos, mão de obra, transporte) e as vendas de cada safra.</li>
+                <li><strong>Consulta:</strong> o relatório que compara a margem de cada cultura no período.</li>
+                <li><strong>Decide:</strong> o que plantar ou criar na próxima safra, com base nos números.</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Calculadora de margem</h2>
+            <p>Digite o custo e a venda de uma safra e veja quanto sobrou de lucro.</p>
+            <form id="calculadora" novalidate>
+                <label for="custo">Custo total da safra (R$)</label>
+                <input type="text" id="custo" inputmode="decimal" placeholder="Ex.: 4500">
+
+                <label for="venda">Total vendido (R$)</label>
+                <input type="text" id="venda" inputmode="decimal" placeholder="Ex.: 6000">
+
+                <p class="erro" id="erro-calculadora" role="alert"></p>
+                <button type="submit">Calcular margem</button>
+            </form>
+            <p class="resultado" id="resultado" role="status"></p>
+        </section>
+
+        <section>
+            <h2>Funcionalidades</h2>
+            <ul>
+                <li>Cadastro de propriedades e áreas de plantio</li>
+                <li>Registro de safras com datas de plantio e colheita</li>
+                <li>Lançamento de custos e receitas</li>
+                <li>Cálculo automático de margem de lucro por cultura</li>
+                <li>Histórico de produção para apoiar pedidos de crédito rural</li>
+            </ul>
+            <p><a class="botao" href="./publico.html">Conhecer o público</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto AgroTech - The Future is Now - FIAP, Engenharia de Software</p>
+        <p>Lucas Gabriel de Castilho - RM 576275</p>
+    </footer>
+</body>
+</html>
